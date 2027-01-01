@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+V01,Normal operation,"ACCEPTED, output = 1","ACCEPTED, output = 1",PASS,Python validation execution
+V02,Missing input,REJECTED: Missing input_a,REJECTED: Missing input_a,PASS,Python validation execution
+V03,Constraint violation,REJECTED: Invalid input_a,REJECTED: Invalid input_a,PASS,Python validation execution
